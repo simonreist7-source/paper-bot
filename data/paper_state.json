@@ -1,1 +1,1 @@
-{"pos": {"side": 1, "entry": 49774.262861999996, "t0": 1796848257.3787327, "why": "NEG cassure mur call", "regime": "NEG", "stop": 49475.617284828, "target": 50371.554016343995, "last_ms": 1796856300000}}
+{"pos": {"side": -1, "entry": 50297.218544, "t0": 1796857275.0460436, "why": "NEG cassure mur put", "regime": "NEG", "stop": 50599.001855264, "target": 49693.651921472, "last_ms": 1796857275046}}
