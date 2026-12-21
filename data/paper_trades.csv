@@ -256,3 +256,4 @@ t_entry,t_exit,side,entry,exit,reason,regime,why,gross_pct,net_pct
 2026-12-21 08:31:12,2026-12-21 11:05:00,SHORT,45539.3,44992.83,objectif,NEG,NEG cassure mur put,1.2,1.1
 2026-12-21 14:31:17,2026-12-21 15:00:00,SHORT,44894.09,45172.49,stop,NEG,NEG cassure mur put,-0.6201,-0.7201
 2026-12-21 17:31:16,2026-12-21 18:11:00,LONG,45020.74,44741.67,stop,NEG,NEG cassure mur call,-0.6199,-0.7199
+2026-12-21 20:15:52,2026-12-21 22:02:00,SHORT,44716.45,44993.75,stop,NEG,NEG cassure mur put,-0.6201,-0.7201
